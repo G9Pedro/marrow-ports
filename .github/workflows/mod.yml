@@ -1,0 +1,46 @@
+# Tests one port. The mods' own repositories call it.
+name: Test a mod
+on:
+  workflow_call:
+    inputs:
+      marrow:
+        type: string
+        default: v0.3.18
+      blood:
+        type: string
+        default: v0.0.25
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/cache@v4
+        with:
+          path: ~/tools
+          key: tools-${{ inputs.marrow }}-${{ inputs.blood }}
+      - name: Marrow and Blood
+        env:
+          GH_TOKEN: ${{ github.token }}
+          MARROW: ${{ inputs.marrow }}
+          BLOOD: ${{ inputs.blood }}
+        run: |
+          if [ ! -d ~/tools/sdk ]; then
+            mkdir -p ~/tools/{dl,marrow,sdk,blood}; cd ~/tools/dl
+            gh release download "$MARROW" -R MarrowMC/marrow -p "marrow-$MARROW-linux-x86_64.tar.gz" -p "marrow-sdk-$MARROW.tar.gz" -p SHA256SUMS
+            sha256sum -c --ignore-missing SHA256SUMS
+            tar -xzf "marrow-$MARROW-linux-x86_64.tar.gz" -C ../marrow
+            tar -xzf "marrow-sdk-$MARROW.tar.gz" -C ../sdk
+            gh release download "$BLOOD" -R anomalyco/blood -p "blood-${BLOOD#v}-linux-x86_64.tar.gz" -p SHA256SUMS.txt
+            sha256sum -c --ignore-missing SHA256SUMS.txt
+            tar -xzf "blood-${BLOOD#v}-linux-x86_64.tar.gz" -C ../blood
+            rm -rf ~/tools/dl
+          fi
+          for t in marrow blood; do dirname "$(find ~/tools/$t -type f -name $t -perm -u+x | head -1)" >> "$GITHUB_PATH"; done
+          echo "MARROW_SDK=$(dirname "$(find ~/tools/sdk -maxdepth 3 -name workspace.blood | head -1)")" >> "$GITHUB_ENV"
+      - name: Test
+        run: marrow test . --sdk "$MARROW_SDK" --db "$RUNNER_TEMP/db"
+      - name: Pack
+        run: marrow pack . -o "$RUNNER_TEMP/out" --sdk "$MARROW_SDK" --db "$RUNNER_TEMP/db"
