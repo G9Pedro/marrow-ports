@@ -8,4 +8,11 @@ Each port has its own repository, with a test that runs in the real game. This o
 the workflow that tests them.
 
 <!-- list -->
+3 ports so far.
+
+| | Mod | What it does | Original |
+|---|---|---|---|
+| <img src="https://raw.githubusercontent.com/G9Pedro/marrow-ceilingtorch/main/docs/logo.svg" width="40" alt=""> | [Ceiling Torch](https://github.com/G9Pedro/marrow-ceilingtorch) | Place torches on the underside of blocks. | [bl4ckscor3/CeilingTorch](https://github.com/bl4ckscor3/CeilingTorch) |
+| <img src="https://raw.githubusercontent.com/G9Pedro/marrow-tntimer/main/docs/logo.svg" width="40" alt=""> | [TNTimer](https://github.com/G9Pedro/marrow-tntimer) | A countdown for primed TNT, above it or in a list on the screen. | [Gabrieli2806/TNTimer](https://github.com/Gabrieli2806/TNTimer) |
+| <img src="https://raw.githubusercontent.com/G9Pedro/marrow-tnttime/main/docs/logo.svg" width="40" alt=""> | [TNT Time](https://github.com/G9Pedro/marrow-tnttime) | Shows the seconds left above primed TNT. | [shateq/tnttime](https://github.com/shateq/tnttime) |
 <!-- /list -->
