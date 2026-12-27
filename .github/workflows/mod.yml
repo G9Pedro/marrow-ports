@@ -4,8 +4,9 @@ on:
   workflow_call:
     inputs:
       marrow:
+        description: Empty takes the version in the mod's sdk line.
         type: string
-        default: v0.3.18
+        default: ''
       blood:
         type: string
         default: v0.0.25
@@ -17,14 +18,20 @@ jobs:
     timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
+      - id: v
+        env:
+          MARROW: ${{ inputs.marrow }}
+        run: |
+          v=${MARROW:-v$(sed -n 's/^ *sdk: *"\^\([0-9.]*\)".*/\1/p' marrow.blood | head -1)}
+          [ "$v" != v ]; echo "marrow=$v" >> "$GITHUB_OUTPUT"
       - uses: actions/cache@v4
         with:
           path: ~/tools
-          key: tools-${{ inputs.marrow }}-${{ inputs.blood }}
+          key: tools-${{ steps.v.outputs.marrow }}-${{ inputs.blood }}
       - name: Marrow and Blood
         env:
           GH_TOKEN: ${{ github.token }}
-          MARROW: ${{ inputs.marrow }}
+          MARROW: ${{ steps.v.outputs.marrow }}
           BLOOD: ${{ inputs.blood }}
         run: |
           if [ ! -d ~/tools/sdk ]; then
