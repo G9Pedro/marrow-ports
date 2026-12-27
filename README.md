@@ -8,7 +8,7 @@ Each port has its own repository, with a test that runs in the real game. This o
 the workflow that tests them.
 
 <!-- list -->
-17 ports so far.
+18 ports so far.
 
 | | Mod | What it does | Original |
 |---|---|---|---|
@@ -22,6 +22,7 @@ the workflow that tests them.
 | <img src="https://raw.githubusercontent.com/G9Pedro/marrow-dashboard/main/docs/logo.svg" width="40" alt=""> | [Dashboard](https://github.com/G9Pedro/marrow-dashboard) | F3 wheels for time, weather and difficulty, like the game mode switcher. | [ThatGravyBoat/Dashboard](https://github.com/ThatGravyBoat/Dashboard) |
 | <img src="https://raw.githubusercontent.com/G9Pedro/marrow-dramaticdoors/main/docs/logo.svg" width="40" alt=""> | [Dramatic Doors](https://github.com/G9Pedro/marrow-dramaticdoors) | Tall doors, three blocks high, and short doors, one block high, for every Minecraft door. | [Kitteh6660/DramaticDoors](https://github.com/Kitteh6660/DramaticDoors) |
 | <img src="https://raw.githubusercontent.com/G9Pedro/marrow-dropconfirm/main/docs/logo.svg" width="40" alt=""> | [Drop Confirm](https://github.com/G9Pedro/marrow-dropconfirm) | Asks for a second press before you drop a valuable item. | [xorwyrm/drop-confirm](https://github.com/xorwyrm/drop-confirm) |
+| <img src="https://raw.githubusercontent.com/G9Pedro/marrow-dyedend/main/docs/logo.svg" width="40" alt=""> | [Dyed End](https://github.com/G9Pedro/marrow-dyedend) | End stone bricks, stairs, slabs and walls in sixteen colours. | [StarWithRockDots/dyedend](https://github.com/StarWithRockDots/dyedend) |
 | <img src="https://raw.githubusercontent.com/G9Pedro/marrow-elevatormod/main/docs/logo.svg" width="40" alt=""> | [Elevator Mod](https://github.com/G9Pedro/marrow-elevatormod) | Jump on an elevator to go up to the next one, sneak to go down. | [VsnGamer/ElevatorMod](https://github.com/VsnGamer/ElevatorMod) |
 | <img src="https://raw.githubusercontent.com/G9Pedro/marrow-foodexpansion/main/docs/logo.svg" width="40" alt=""> | [Food Expansion](https://github.com/G9Pedro/marrow-foodexpansion) | More than thirty new foods, meat from more animals, a chocolate cake and stew bowls that stack. | [raulsmartin/Food-Expansion](https://github.com/raulsmartin/Food-Expansion) |
 | <img src="https://raw.githubusercontent.com/G9Pedro/marrow-guarding/main/docs/logo.svg" width="40" alt=""> | [Guarding](https://github.com/G9Pedro/marrow-guarding) | Parry with a shield, a netherite shield with trims and two shield enchantments. | [Team-Abode/guarding](https://github.com/Team-Abode/guarding) |
