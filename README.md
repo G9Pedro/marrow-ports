@@ -8,7 +8,7 @@ Each port has its own repository, with a test that runs in the real game. This o
 the workflow that tests them.
 
 <!-- list -->
-27 ports so far.
+28 ports so far.
 
 | | Mod | What it does | Original |
 |---|---|---|---|
@@ -27,6 +27,7 @@ the workflow that tests them.
 | <img src="https://raw.githubusercontent.com/G9Pedro/marrow-dyedend/main/docs/logo.svg" width="40" alt=""> | [Dyed End](https://github.com/G9Pedro/marrow-dyedend) | End stone bricks, stairs, slabs and walls in sixteen colours. | [StarWithRockDots/dyedend](https://github.com/StarWithRockDots/dyedend) |
 | <img src="https://raw.githubusercontent.com/G9Pedro/marrow-egggenerator/main/docs/logo.svg" width="40" alt=""> | [Egg Generator](https://github.com/G9Pedro/marrow-egggenerator) | Four tiers of blocks that make eggs for a hopper. | [OffsetMods538/Egg-Generator](https://github.com/OffsetMods538/Egg-Generator) |
 | <img src="https://raw.githubusercontent.com/G9Pedro/marrow-elevatormod/main/docs/logo.svg" width="40" alt=""> | [Elevator Mod](https://github.com/G9Pedro/marrow-elevatormod) | Jump on an elevator to go up to the next one, sneak to go down. | [VsnGamer/ElevatorMod](https://github.com/VsnGamer/ElevatorMod) |
+| <img src="https://raw.githubusercontent.com/G9Pedro/marrow-expcounter/main/docs/logo.svg" width="40" alt=""> | [EXP Counter](https://github.com/G9Pedro/marrow-expcounter) | Your experience points towards the next level and in total, above the experience bar. | [Mars-The-Planet/EXP-Counter](https://github.com/Mars-The-Planet/EXP-Counter) |
 | <img src="https://raw.githubusercontent.com/G9Pedro/marrow-fishingreal/main/docs/logo.svg" width="40" alt=""> | [Fishing Real](https://github.com/G9Pedro/marrow-fishingreal) | Fishing pulls up the living fish instead of the item. | [ExpensiveKoala/Fishing-Real](https://github.com/ExpensiveKoala/Fishing-Real) |
 | <img src="https://raw.githubusercontent.com/G9Pedro/marrow-foodexpansion/main/docs/logo.svg" width="40" alt=""> | [Food Expansion](https://github.com/G9Pedro/marrow-foodexpansion) | More than thirty new foods, meat from more animals, a chocolate cake and stew bowls that stack. | [raulsmartin/Food-Expansion](https://github.com/raulsmartin/Food-Expansion) |
 | <img src="https://raw.githubusercontent.com/G9Pedro/marrow-guarding/main/docs/logo.svg" width="40" alt=""> | [Guarding](https://github.com/G9Pedro/marrow-guarding) | Parry with a shield, a netherite shield with trims and two shield enchantments. | [Team-Abode/guarding](https://github.com/Team-Abode/guarding) |
