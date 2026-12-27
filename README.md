@@ -8,7 +8,7 @@ Each port has its own repository, with a test that runs in the real game. This o
 the workflow that tests them.
 
 <!-- list -->
-35 ports so far.
+37 ports so far.
 
 | | Mod | What it does | Original |
 |---|---|---|---|
@@ -22,6 +22,7 @@ the workflow that tests them.
 | <img src="https://raw.githubusercontent.com/G9Pedro/marrow-damagevignette/main/docs/logo.svg" width="40" alt=""> | [DamageVignette](https://github.com/G9Pedro/marrow-damagevignette) | Draws a red screen vignette when health is low or you take damage. | [Octol1ttle/DamageVignette](https://github.com/Octol1ttle/DamageVignette) |
 | <img src="https://raw.githubusercontent.com/G9Pedro/marrow-dashboard/main/docs/logo.svg" width="40" alt=""> | [Dashboard](https://github.com/G9Pedro/marrow-dashboard) | F3 wheels for time, weather and difficulty, like the game mode switcher. | [ThatGravyBoat/Dashboard](https://github.com/ThatGravyBoat/Dashboard) |
 | <img src="https://raw.githubusercontent.com/G9Pedro/marrow-detailarmorbar/main/docs/logo.svg" width="40" alt=""> | [Detail Armor Bar](https://github.com/G9Pedro/marrow-detailarmorbar) | The armor bar shows material, trim, enchantments and wear. | [coredex-source/DetailArmorBarReconstructed](https://github.com/coredex-source/DetailArmorBarReconstructed) |
+| <img src="https://raw.githubusercontent.com/G9Pedro/marrow-disarmtripwire/main/docs/logo.svg" width="40" alt=""> | [DisarmTripwire](https://github.com/G9Pedro/marrow-disarmtripwire) | Hit a tripwire with shears to disarm it. It stays in place. | [ton185/DisarmTripwire](https://github.com/ton185/DisarmTripwire) |
 | <img src="https://raw.githubusercontent.com/G9Pedro/marrow-doorknocking/main/docs/logo.svg" width="40" alt=""> | [Door Knocking](https://github.com/G9Pedro/marrow-doorknocking) | Hit a door, trapdoor or fence gate with an empty hand and it knocks. | [Dragon-Seeker/door-knocking](https://github.com/Dragon-Seeker/door-knocking) |
 | <img src="https://raw.githubusercontent.com/G9Pedro/marrow-dramaticdoors/main/docs/logo.svg" width="40" alt=""> | [Dramatic Doors](https://github.com/G9Pedro/marrow-dramaticdoors) | Tall doors, three blocks high, and short doors, one block high, for every Minecraft door. | [Kitteh6660/DramaticDoors](https://github.com/Kitteh6660/DramaticDoors) |
 | <img src="https://raw.githubusercontent.com/G9Pedro/marrow-dropconfirm/main/docs/logo.svg" width="40" alt=""> | [Drop Confirm](https://github.com/G9Pedro/marrow-dropconfirm) | Asks for a second press before you drop a valuable item. | [xorwyrm/drop-confirm](https://github.com/xorwyrm/drop-confirm) |
@@ -42,6 +43,7 @@ the workflow that tests them.
 | <img src="https://raw.githubusercontent.com/G9Pedro/marrow-ramel/main/docs/logo.svg" width="40" alt=""> | [Ramel](https://github.com/G9Pedro/marrow-ramel) | A dashing camel rams and throws what it runs into. | [rosebudmods/ramel](https://github.com/rosebudmods/ramel) |
 | <img src="https://raw.githubusercontent.com/G9Pedro/marrow-rsec/main/docs/logo.svg" width="40" alt=""> | [Rain Should Extinguish Campfires](https://github.com/G9Pedro/marrow-rsec) | Rain puts out campfires that stand in the open. | [restonic4/Rain-should-extinguish-campfires](https://github.com/restonic4/Rain-should-extinguish-campfires) |
 | <img src="https://raw.githubusercontent.com/G9Pedro/marrow-sagebrush/main/docs/logo.svg" width="40" alt=""> | [Sage Brush](https://github.com/G9Pedro/marrow-sagebrush) | Brush mobs: feathers from chickens and parrots, scutes from turtles, hearts from pets. | [davidjjung/sagebrush](https://github.com/davidjjung/sagebrush) |
+| <img src="https://raw.githubusercontent.com/G9Pedro/marrow-stitchedsnow/main/docs/logo.svg" width="40" alt=""> | [Stitched Snow](https://github.com/G9Pedro/marrow-stitchedsnow) | Snow piles up in layers while it snows, deeper against walls and other snow. | [Slainlight/StitchedSnow](https://github.com/Slainlight/StitchedSnow) |
 | <img src="https://raw.githubusercontent.com/G9Pedro/marrow-tntimer/main/docs/logo.svg" width="40" alt=""> | [TNTimer](https://github.com/G9Pedro/marrow-tntimer) | A countdown for primed TNT, above it or in a list on the screen. | [Gabrieli2806/TNTimer](https://github.com/Gabrieli2806/TNTimer) |
 | <img src="https://raw.githubusercontent.com/G9Pedro/marrow-tnttime/main/docs/logo.svg" width="40" alt=""> | [TNT Time](https://github.com/G9Pedro/marrow-tnttime) | Shows the seconds left above primed TNT. | [shateq/tnttime](https://github.com/shateq/tnttime) |
 | <img src="https://raw.githubusercontent.com/G9Pedro/marrow-togglenametags/main/docs/logo.svg" width="40" alt=""> | [Toggle Nametags](https://github.com/G9Pedro/marrow-togglenametags) | Keys to hide name tags and boss bars and to show your own name tag. | [Greek/ToggleNametags](https://github.com/Greek/ToggleNametags) |
