@@ -8,7 +8,7 @@ Each port has its own repository, with a test that runs in the real game. This o
 the workflow that tests them.
 
 <!-- list -->
-25 ports so far.
+27 ports so far.
 
 | | Mod | What it does | Original |
 |---|---|---|---|
@@ -21,6 +21,7 @@ the workflow that tests them.
 | <img src="https://raw.githubusercontent.com/G9Pedro/marrow-customizableelytra/main/docs/logo.svg" width="40" alt=""> | [Customizable Elytra](https://github.com/G9Pedro/marrow-customizableelytra) | Dye, pattern and trim each elytra wing on its own. | [Hidoni/CustomizableElytra](https://github.com/Hidoni/CustomizableElytra) |
 | <img src="https://raw.githubusercontent.com/G9Pedro/marrow-damagevignette/main/docs/logo.svg" width="40" alt=""> | [DamageVignette](https://github.com/G9Pedro/marrow-damagevignette) | Draws a red screen vignette when health is low or you take damage. | [Octol1ttle/DamageVignette](https://github.com/Octol1ttle/DamageVignette) |
 | <img src="https://raw.githubusercontent.com/G9Pedro/marrow-dashboard/main/docs/logo.svg" width="40" alt=""> | [Dashboard](https://github.com/G9Pedro/marrow-dashboard) | F3 wheels for time, weather and difficulty, like the game mode switcher. | [ThatGravyBoat/Dashboard](https://github.com/ThatGravyBoat/Dashboard) |
+| <img src="https://raw.githubusercontent.com/G9Pedro/marrow-doorknocking/main/docs/logo.svg" width="40" alt=""> | [Door Knocking](https://github.com/G9Pedro/marrow-doorknocking) | Hit a door, trapdoor or fence gate with an empty hand and it knocks. | [Dragon-Seeker/door-knocking](https://github.com/Dragon-Seeker/door-knocking) |
 | <img src="https://raw.githubusercontent.com/G9Pedro/marrow-dramaticdoors/main/docs/logo.svg" width="40" alt=""> | [Dramatic Doors](https://github.com/G9Pedro/marrow-dramaticdoors) | Tall doors, three blocks high, and short doors, one block high, for every Minecraft door. | [Kitteh6660/DramaticDoors](https://github.com/Kitteh6660/DramaticDoors) |
 | <img src="https://raw.githubusercontent.com/G9Pedro/marrow-dropconfirm/main/docs/logo.svg" width="40" alt=""> | [Drop Confirm](https://github.com/G9Pedro/marrow-dropconfirm) | Asks for a second press before you drop a valuable item. | [xorwyrm/drop-confirm](https://github.com/xorwyrm/drop-confirm) |
 | <img src="https://raw.githubusercontent.com/G9Pedro/marrow-dyedend/main/docs/logo.svg" width="40" alt=""> | [Dyed End](https://github.com/G9Pedro/marrow-dyedend) | End stone bricks, stairs, slabs and walls in sixteen colours. | [StarWithRockDots/dyedend](https://github.com/StarWithRockDots/dyedend) |
@@ -37,4 +38,5 @@ the workflow that tests them.
 | <img src="https://raw.githubusercontent.com/G9Pedro/marrow-tntimer/main/docs/logo.svg" width="40" alt=""> | [TNTimer](https://github.com/G9Pedro/marrow-tntimer) | A countdown for primed TNT, above it or in a list on the screen. | [Gabrieli2806/TNTimer](https://github.com/Gabrieli2806/TNTimer) |
 | <img src="https://raw.githubusercontent.com/G9Pedro/marrow-tnttime/main/docs/logo.svg" width="40" alt=""> | [TNT Time](https://github.com/G9Pedro/marrow-tnttime) | Shows the seconds left above primed TNT. | [shateq/tnttime](https://github.com/shateq/tnttime) |
 | <img src="https://raw.githubusercontent.com/G9Pedro/marrow-unseaworthy/main/docs/logo.svg" width="40" alt=""> | [Unseaworthy](https://github.com/G9Pedro/marrow-unseaworthy) | Boats are tossed about in oceans and break apart. | [murphy-slaw/unseaworthy](https://github.com/murphy-slaw/unseaworthy) |
+| <img src="https://raw.githubusercontent.com/G9Pedro/marrow-wanderingcollector/main/docs/logo.svg" width="40" alt=""> | [Wandering Collector](https://github.com/G9Pedro/marrow-wanderingcollector) | Wandering traders sell you the items you lost. | [Siphalor/wandering-collector](https://github.com/Siphalor/wandering-collector) |
 <!-- /list -->
