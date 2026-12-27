@@ -8,7 +8,7 @@ Each port has its own repository, with a test that runs in the real game. This o
 the workflow that tests them.
 
 <!-- list -->
-31 ports so far.
+32 ports so far.
 
 | | Mod | What it does | Original |
 |---|---|---|---|
@@ -38,6 +38,7 @@ the workflow that tests them.
 | <img src="https://raw.githubusercontent.com/G9Pedro/marrow-iseewhatyoudidthere/main/docs/logo.svg" width="40" alt=""> | [I See What You Did There!](https://github.com/G9Pedro/marrow-iseewhatyoudidthere) | Credits the player behind a death by fire, lava, water, a fall, an anvil or a creeper. Server only. | [Khajiitos/ISWYDT](https://github.com/Khajiitos/ISWYDT) |
 | <img src="https://raw.githubusercontent.com/G9Pedro/marrow-playerladder/main/docs/logo.svg" width="40" alt=""> | [PlayerLadder](https://github.com/G9Pedro/marrow-playerladder) | Right click a player with an empty hand to sit on their head. | [ForwarD-NerN/PlayerLadder](https://github.com/ForwarD-NerN/PlayerLadder) |
 | <img src="https://raw.githubusercontent.com/G9Pedro/marrow-ramel/main/docs/logo.svg" width="40" alt=""> | [Ramel](https://github.com/G9Pedro/marrow-ramel) | A dashing camel rams and throws what it runs into. | [rosebudmods/ramel](https://github.com/rosebudmods/ramel) |
+| <img src="https://raw.githubusercontent.com/G9Pedro/marrow-rsec/main/docs/logo.svg" width="40" alt=""> | [Rain Should Extinguish Campfires](https://github.com/G9Pedro/marrow-rsec) | Rain puts out campfires that stand in the open. | [restonic4/Rain-should-extinguish-campfires](https://github.com/restonic4/Rain-should-extinguish-campfires) |
 | <img src="https://raw.githubusercontent.com/G9Pedro/marrow-sagebrush/main/docs/logo.svg" width="40" alt=""> | [Sage Brush](https://github.com/G9Pedro/marrow-sagebrush) | Brush mobs: feathers from chickens and parrots, scutes from turtles, hearts from pets. | [davidjjung/sagebrush](https://github.com/davidjjung/sagebrush) |
 | <img src="https://raw.githubusercontent.com/G9Pedro/marrow-tntimer/main/docs/logo.svg" width="40" alt=""> | [TNTimer](https://github.com/G9Pedro/marrow-tntimer) | A countdown for primed TNT, above it or in a list on the screen. | [Gabrieli2806/TNTimer](https://github.com/Gabrieli2806/TNTimer) |
 | <img src="https://raw.githubusercontent.com/G9Pedro/marrow-tnttime/main/docs/logo.svg" width="40" alt=""> | [TNT Time](https://github.com/G9Pedro/marrow-tnttime) | Shows the seconds left above primed TNT. | [shateq/tnttime](https://github.com/shateq/tnttime) |
