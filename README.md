@@ -8,11 +8,14 @@ Each port has its own repository, with a test that runs in the real game. This o
 the workflow that tests them.
 
 <!-- list -->
-4 ports so far.
+7 ports so far.
 
 | | Mod | What it does | Original |
 |---|---|---|---|
+| <img src="https://raw.githubusercontent.com/G9Pedro/marrow-armorposer/main/docs/logo.svg" width="40" alt=""> | [Armor Poser](https://github.com/G9Pedro/marrow-armorposer) | Sneak and right click an armor stand to pose it on a screen. | [Mrbysco/Armor-Poser](https://github.com/Mrbysco/Armor-Poser) |
 | <img src="https://raw.githubusercontent.com/G9Pedro/marrow-ceilingtorch/main/docs/logo.svg" width="40" alt=""> | [Ceiling Torch](https://github.com/G9Pedro/marrow-ceilingtorch) | Place torches on the underside of blocks. | [bl4ckscor3/CeilingTorch](https://github.com/bl4ckscor3/CeilingTorch) |
+| <img src="https://raw.githubusercontent.com/G9Pedro/marrow-dashboard/main/docs/logo.svg" width="40" alt=""> | [Dashboard](https://github.com/G9Pedro/marrow-dashboard) | F3 wheels for time, weather and difficulty, like the game mode switcher. | [ThatGravyBoat/Dashboard](https://github.com/ThatGravyBoat/Dashboard) |
+| <img src="https://raw.githubusercontent.com/G9Pedro/marrow-foodexpansion/main/docs/logo.svg" width="40" alt=""> | [Food Expansion](https://github.com/G9Pedro/marrow-foodexpansion) | More than thirty new foods, meat from more animals, a chocolate cake and stew bowls that stack. | [raulsmartin/Food-Expansion](https://github.com/raulsmartin/Food-Expansion) |
 | <img src="https://raw.githubusercontent.com/G9Pedro/marrow-guarding/main/docs/logo.svg" width="40" alt=""> | [Guarding](https://github.com/G9Pedro/marrow-guarding) | Parry with a shield, a netherite shield with trims and two shield enchantments. | [Team-Abode/guarding](https://github.com/Team-Abode/guarding) |
 | <img src="https://raw.githubusercontent.com/G9Pedro/marrow-tntimer/main/docs/logo.svg" width="40" alt=""> | [TNTimer](https://github.com/G9Pedro/marrow-tntimer) | A countdown for primed TNT, above it or in a list on the screen. | [Gabrieli2806/TNTimer](https://github.com/Gabrieli2806/TNTimer) |
 | <img src="https://raw.githubusercontent.com/G9Pedro/marrow-tnttime/main/docs/logo.svg" width="40" alt=""> | [TNT Time](https://github.com/G9Pedro/marrow-tnttime) | Shows the seconds left above primed TNT. | [shateq/tnttime](https://github.com/shateq/tnttime) |
