@@ -8,7 +8,7 @@ Each port has its own repository, with a test that runs in the real game. This o
 the workflow that tests them.
 
 <!-- list -->
-38 ports so far.
+39 ports so far.
 
 | | Mod | What it does | Original |
 |---|---|---|---|
@@ -35,6 +35,7 @@ the workflow that tests them.
 | <img src="https://raw.githubusercontent.com/G9Pedro/marrow-expcounter/main/docs/logo.svg" width="40" alt=""> | [EXP Counter](https://github.com/G9Pedro/marrow-expcounter) | Your experience points towards the next level and in total, above the experience bar. | [Mars-The-Planet/EXP-Counter](https://github.com/Mars-The-Planet/EXP-Counter) |
 | <img src="https://raw.githubusercontent.com/G9Pedro/marrow-fishingreal/main/docs/logo.svg" width="40" alt=""> | [Fishing Real](https://github.com/G9Pedro/marrow-fishingreal) | Fishing pulls up the living fish instead of the item. | [ExpensiveKoala/Fishing-Real](https://github.com/ExpensiveKoala/Fishing-Real) |
 | <img src="https://raw.githubusercontent.com/G9Pedro/marrow-foodexpansion/main/docs/logo.svg" width="40" alt=""> | [Food Expansion](https://github.com/G9Pedro/marrow-foodexpansion) | More than thirty new foods, meat from more animals, a chocolate cake and stew bowls that stack. | [raulsmartin/Food-Expansion](https://github.com/raulsmartin/Food-Expansion) |
+| <img src="https://raw.githubusercontent.com/G9Pedro/marrow-frogpetting/main/docs/logo.svg" width="40" alt=""> | [Pet Frogs and More](https://github.com/G9Pedro/marrow-frogpetting) | Pet the animals: an empty hand or the pet key brings their sound, a heart and a little movement. | [Trinketina/Frog-Petting](https://github.com/Trinketina/Frog-Petting) |
 | <img src="https://raw.githubusercontent.com/G9Pedro/marrow-guarding/main/docs/logo.svg" width="40" alt=""> | [Guarding](https://github.com/G9Pedro/marrow-guarding) | Parry with a shield, a netherite shield with trims and two shield enchantments. | [Team-Abode/guarding](https://github.com/Team-Abode/guarding) |
 | <img src="https://raw.githubusercontent.com/G9Pedro/marrow-illagerinvasion/main/docs/logo.svg" width="40" alt=""> | [Illager Invasion](https://github.com/G9Pedro/marrow-illagerinvasion) | New illagers with their own attacks, an imbuing table, a throwable hatchet, the Horn of Sight and new structures. | [Fuzss/illager-invasion](https://github.com/Fuzss/illager-invasion) |
 | <img src="https://raw.githubusercontent.com/G9Pedro/marrow-improvedsigns/main/docs/logo.svg" width="40" alt=""> | [Improved Signs](https://github.com/G9Pedro/marrow-improvedsigns) | Signs keep and copy their text, clicks pass through signs and frames. | [craftycorvid/ImprovedSigns](https://github.com/craftycorvid/ImprovedSigns) |
