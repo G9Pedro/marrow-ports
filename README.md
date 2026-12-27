@@ -8,7 +8,7 @@ Each port has its own repository, with a test that runs in the real game. This o
 the workflow that tests them.
 
 <!-- list -->
-15 ports so far.
+16 ports so far.
 
 | | Mod | What it does | Original |
 |---|---|---|---|
@@ -18,6 +18,7 @@ the workflow that tests them.
 | <img src="https://raw.githubusercontent.com/G9Pedro/marrow-compblocks/main/docs/logo.svg" width="40" alt=""> | [Better Compressed Blocks](https://github.com/G9Pedro/marrow-compblocks) | Eight tiers of compressed versions of blocks and items, packed and unpacked in a crafting table. | [MrLoLf/compblocks](https://github.com/MrLoLf/compblocks) |
 | <img src="https://raw.githubusercontent.com/G9Pedro/marrow-creepydecorations/main/docs/logo.svg" width="40" alt=""> | [Creepy Decorations](https://github.com/G9Pedro/marrow-creepydecorations) | Six horror decorations: a haunted pumpkin, a broken doll, a gravestone, a cross, a shackle and an emerging hand. | [JustErikSK/CreepyDecorations-Mod](https://github.com/JustErikSK/CreepyDecorations-Mod) |
 | <img src="https://raw.githubusercontent.com/G9Pedro/marrow-crosshairaddons/main/docs/logo.svg" width="40" alt=""> | [Crosshair Addons](https://github.com/G9Pedro/marrow-crosshairaddons) | Small icons around the crosshair. | [Walksy/Crosshair-Addons](https://github.com/Walksy/Crosshair-Addons) |
+| <img src="https://raw.githubusercontent.com/G9Pedro/marrow-customizableelytra/main/docs/logo.svg" width="40" alt=""> | [Customizable Elytra](https://github.com/G9Pedro/marrow-customizableelytra) | Dye, pattern and trim each elytra wing on its own. | [Hidoni/CustomizableElytra](https://github.com/Hidoni/CustomizableElytra) |
 | <img src="https://raw.githubusercontent.com/G9Pedro/marrow-dashboard/main/docs/logo.svg" width="40" alt=""> | [Dashboard](https://github.com/G9Pedro/marrow-dashboard) | F3 wheels for time, weather and difficulty, like the game mode switcher. | [ThatGravyBoat/Dashboard](https://github.com/ThatGravyBoat/Dashboard) |
 | <img src="https://raw.githubusercontent.com/G9Pedro/marrow-dramaticdoors/main/docs/logo.svg" width="40" alt=""> | [Dramatic Doors](https://github.com/G9Pedro/marrow-dramaticdoors) | Tall doors, three blocks high, and short doors, one block high, for every Minecraft door. | [Kitteh6660/DramaticDoors](https://github.com/Kitteh6660/DramaticDoors) |
 | <img src="https://raw.githubusercontent.com/G9Pedro/marrow-elevatormod/main/docs/logo.svg" width="40" alt=""> | [Elevator Mod](https://github.com/G9Pedro/marrow-elevatormod) | Jump on an elevator to go up to the next one, sneak to go down. | [VsnGamer/ElevatorMod](https://github.com/VsnGamer/ElevatorMod) |
