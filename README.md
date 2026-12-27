@@ -8,7 +8,7 @@ Each port has its own repository, with a test that runs in the real game. This o
 the workflow that tests them.
 
 <!-- list -->
-37 ports so far.
+38 ports so far.
 
 | | Mod | What it does | Original |
 |---|---|---|---|
@@ -47,6 +47,7 @@ the workflow that tests them.
 | <img src="https://raw.githubusercontent.com/G9Pedro/marrow-tntimer/main/docs/logo.svg" width="40" alt=""> | [TNTimer](https://github.com/G9Pedro/marrow-tntimer) | A countdown for primed TNT, above it or in a list on the screen. | [Gabrieli2806/TNTimer](https://github.com/Gabrieli2806/TNTimer) |
 | <img src="https://raw.githubusercontent.com/G9Pedro/marrow-tnttime/main/docs/logo.svg" width="40" alt=""> | [TNT Time](https://github.com/G9Pedro/marrow-tnttime) | Shows the seconds left above primed TNT. | [shateq/tnttime](https://github.com/shateq/tnttime) |
 | <img src="https://raw.githubusercontent.com/G9Pedro/marrow-togglenametags/main/docs/logo.svg" width="40" alt=""> | [Toggle Nametags](https://github.com/G9Pedro/marrow-togglenametags) | Keys to hide name tags and boss bars and to show your own name tag. | [Greek/ToggleNametags](https://github.com/Greek/ToggleNametags) |
+| <img src="https://raw.githubusercontent.com/G9Pedro/marrow-trofers/main/docs/logo.svg" width="40" alt=""> | [Trofers](https://github.com/G9Pedro/marrow-trofers) | Trophies that mobs drop by a small chance. Put them on show, and click some of them for a small reward. | [ochotonida/trofers](https://github.com/ochotonida/trofers) |
 | <img src="https://raw.githubusercontent.com/G9Pedro/marrow-unseaworthy/main/docs/logo.svg" width="40" alt=""> | [Unseaworthy](https://github.com/G9Pedro/marrow-unseaworthy) | Boats are tossed about in oceans and break apart. | [murphy-slaw/unseaworthy](https://github.com/murphy-slaw/unseaworthy) |
 | <img src="https://raw.githubusercontent.com/G9Pedro/marrow-wanderingcollector/main/docs/logo.svg" width="40" alt=""> | [Wandering Collector](https://github.com/G9Pedro/marrow-wanderingcollector) | Wandering traders sell you the items you lost. | [Siphalor/wandering-collector](https://github.com/Siphalor/wandering-collector) |
 <!-- /list -->
