@@ -8,7 +8,7 @@ Each port has its own repository, with a test that runs in the real game. This o
 the workflow that tests them.
 
 <!-- list -->
-91 ports so far.
+92 ports so far.
 
 | | Mod | What it does | Original |
 |---|---|---|---|
@@ -80,6 +80,7 @@ the workflow that tests them.
 | <img src="https://raw.githubusercontent.com/G9Pedro/marrow-rsec/main/docs/logo.svg" width="40" alt=""> | [Rain Should Extinguish Campfires](https://github.com/G9Pedro/marrow-rsec) | Rain puts out campfires that stand in the open. | [restonic4/Rain-should-extinguish-campfires](https://github.com/restonic4/Rain-should-extinguish-campfires) |
 | <img src="https://raw.githubusercontent.com/G9Pedro/marrow-sagebrush/main/docs/logo.svg" width="40" alt=""> | [Sage Brush](https://github.com/G9Pedro/marrow-sagebrush) | Brush mobs: feathers from chickens and parrots, scutes from turtles, hearts from pets. | [davidjjung/sagebrush](https://github.com/davidjjung/sagebrush) |
 | <img src="https://raw.githubusercontent.com/G9Pedro/marrow-serverexpansion/main/docs/logo.svg" width="40" alt=""> | [Server Expansion](https://github.com/G9Pedro/marrow-serverexpansion) | Clears dropped items on a timer and keeps them for recovery. Server only. | [mykodb/server_expansion](https://github.com/mykodb/server_expansion) |
+| <img src="https://raw.githubusercontent.com/G9Pedro/marrow-simplecopy/main/docs/logo.svg" width="40" alt=""> | [Simple Copy](https://github.com/G9Pedro/marrow-simplecopy) | Copy enchanted books in an anvil with a plain book. Server only. | [Ikairo-dev/simplecopy](https://github.com/Ikairo-dev/simplecopy) |
 | <img src="https://raw.githubusercontent.com/G9Pedro/marrow-simpleluckyblock/main/docs/logo.svg" width="40" alt=""> | [Simple Lucky Block](https://github.com/G9Pedro/marrow-simpleluckyblock) | A block that gives a reward or a punishment when you break it. | [af-an/simpleluckyblock](https://github.com/af-an/simpleluckyblock) |
 | <img src="https://raw.githubusercontent.com/G9Pedro/marrow-simplequiver/main/docs/logo.svg" width="40" alt=""> | [Simple Quiver](https://github.com/G9Pedro/marrow-simplequiver) | A quiver that carries 256 arrows, feeds your bow and crossbow, and lets you pick the next arrow. | [Strubbelkopp/Quiver](https://github.com/Strubbelkopp/Quiver) |
 | <img src="https://raw.githubusercontent.com/G9Pedro/marrow-smartvillagers/main/docs/logo.svg" width="40" alt=""> | [Smart Villagers Follow Emeralds](https://github.com/G9Pedro/marrow-smartvillagers) | Villagers follow players who hold emeralds. | [enjarai/smart-villagers-follow-emeralds](https://github.com/enjarai/smart-villagers-follow-emeralds) |
