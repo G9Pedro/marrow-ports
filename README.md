@@ -8,7 +8,7 @@ Each port has its own repository, with a test that runs in the real game. This o
 the workflow that tests them.
 
 <!-- list -->
-50 ports so far.
+51 ports so far.
 
 | | Mod | What it does | Original |
 |---|---|---|---|
@@ -32,6 +32,7 @@ the workflow that tests them.
 | <img src="https://raw.githubusercontent.com/G9Pedro/marrow-durabilitynotifier/main/docs/logo.svg" width="40" alt=""> | [Durability Notifier](https://github.com/G9Pedro/marrow-durabilitynotifier) | A sound and a warning above the hotbar when a tool or armour is nearly broken. | [Mrbysco/Durability-Notifier](https://github.com/Mrbysco/Durability-Notifier) |
 | <img src="https://raw.githubusercontent.com/G9Pedro/marrow-durabilityplus/main/docs/logo.svg" width="40" alt=""> | [Durability Plus](https://github.com/G9Pedro/marrow-durabilityplus) | Shows the durability of items in their tooltip, such as 123 / 250, coloured by how much is left. | [d3d1/DurabilityPlus](https://github.com/d3d1/DurabilityPlus) |
 | <img src="https://raw.githubusercontent.com/G9Pedro/marrow-dyedend/main/docs/logo.svg" width="40" alt=""> | [Dyed End](https://github.com/G9Pedro/marrow-dyedend) | End stone bricks, stairs, slabs and walls in sixteen colours. | [StarWithRockDots/dyedend](https://github.com/StarWithRockDots/dyedend) |
+| <img src="https://raw.githubusercontent.com/G9Pedro/marrow-eastersdelight/main/docs/logo.svg" width="40" alt=""> | [Easter's Delight](https://github.com/G9Pedro/marrow-eastersdelight) | Boiled, painted and chocolate eggs, an egg painter and an egg bunny villager. Needs Farmer's Delight. | [PhantomWing/EasterDelight](https://github.com/PhantomWing/EasterDelight) |
 | <img src="https://raw.githubusercontent.com/G9Pedro/marrow-egggenerator/main/docs/logo.svg" width="40" alt=""> | [Egg Generator](https://github.com/G9Pedro/marrow-egggenerator) | Four tiers of blocks that make eggs for a hopper. | [OffsetMods538/Egg-Generator](https://github.com/OffsetMods538/Egg-Generator) |
 | <img src="https://raw.githubusercontent.com/G9Pedro/marrow-elevatormod/main/docs/logo.svg" width="40" alt=""> | [Elevator Mod](https://github.com/G9Pedro/marrow-elevatormod) | Jump on an elevator to go up to the next one, sneak to go down. | [VsnGamer/ElevatorMod](https://github.com/VsnGamer/ElevatorMod) |
 | <img src="https://raw.githubusercontent.com/G9Pedro/marrow-expcounter/main/docs/logo.svg" width="40" alt=""> | [EXP Counter](https://github.com/G9Pedro/marrow-expcounter) | Your experience points towards the next level and in total, above the experience bar. | [Mars-The-Planet/EXP-Counter](https://github.com/Mars-The-Planet/EXP-Counter) |
