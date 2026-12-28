@@ -8,7 +8,7 @@ Each port has its own repository, with a test that runs in the real game. This o
 the workflow that tests them.
 
 <!-- list -->
-97 ports so far.
+98 ports so far.
 
 | | Mod | What it does | Original |
 |---|---|---|---|
@@ -64,6 +64,7 @@ the workflow that tests them.
 | <img src="https://raw.githubusercontent.com/G9Pedro/marrow-husksdropsand/main/docs/logo.svg" width="40" alt=""> | [Husks Drop Sand](https://github.com/G9Pedro/marrow-husksdropsand) | Husks drop sand, more with Looting. | [Mars-The-Planet/Husks-Drop-Sand](https://github.com/Mars-The-Planet/Husks-Drop-Sand) |
 | <img src="https://raw.githubusercontent.com/G9Pedro/marrow-illagerinvasion/main/docs/logo.svg" width="40" alt=""> | [Illager Invasion](https://github.com/G9Pedro/marrow-illagerinvasion) | New illagers with their own attacks, an imbuing table, a throwable hatchet, the Horn of Sight and new structures. | [Fuzss/illager-invasion](https://github.com/Fuzss/illager-invasion) |
 | <img src="https://raw.githubusercontent.com/G9Pedro/marrow-improvedsigns/main/docs/logo.svg" width="40" alt=""> | [Improved Signs](https://github.com/G9Pedro/marrow-improvedsigns) | Signs keep and copy their text, clicks pass through signs and frames. | [craftycorvid/ImprovedSigns](https://github.com/craftycorvid/ImprovedSigns) |
+| <img src="https://raw.githubusercontent.com/G9Pedro/marrow-infinitedragoneggs/main/docs/logo.svg" width="40" alt=""> | [Infinite Dragon Eggs](https://github.com/G9Pedro/marrow-infinitedragoneggs) | Every Ender Dragon kill leaves a dragon egg, not only the first. | [fokshadev/infinite-dragon-eggs](https://github.com/fokshadev/infinite-dragon-eggs) |
 | <img src="https://raw.githubusercontent.com/G9Pedro/marrow-iseewhatyoudidthere/main/docs/logo.svg" width="40" alt=""> | [I See What You Did There!](https://github.com/G9Pedro/marrow-iseewhatyoudidthere) | Credits the player behind a death by fire, lava, water, a fall, an anvil or a creeper. Server only. | [Khajiitos/ISWYDT](https://github.com/Khajiitos/ISWYDT) |
 | <img src="https://raw.githubusercontent.com/G9Pedro/marrow-itemsigns/main/docs/logo.svg" width="40" alt=""> | [Item Signs](https://github.com/G9Pedro/marrow-itemsigns) | Put items on empty signs, like a flat item frame. | [Roundaround/mc-item-signs](https://github.com/Roundaround/mc-item-signs) |
 | <img src="https://raw.githubusercontent.com/G9Pedro/marrow-jumpresetindicator/main/docs/logo.svg" width="40" alt=""> | [Jump Reset Indicator](https://github.com/G9Pedro/marrow-jumpresetindicator) | Says how early or late your jump came after being hit. | [sootysplash/jump-reset](https://github.com/sootysplash/jump-reset) |
