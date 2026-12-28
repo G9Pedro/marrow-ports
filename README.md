@@ -8,7 +8,7 @@ Each port has its own repository, with a test that runs in the real game. This o
 the workflow that tests them.
 
 <!-- list -->
-110 ports so far.
+111 ports so far.
 
 | | Mod | What it does | Original |
 |---|---|---|---|
@@ -98,6 +98,7 @@ the workflow that tests them.
 | <img src="https://raw.githubusercontent.com/G9Pedro/marrow-simplecopy/main/docs/logo.svg" width="40" alt=""> | [Simple Copy](https://github.com/G9Pedro/marrow-simplecopy) | Copy enchanted books in an anvil with a plain book. Server only. | [Ikairo-dev/simplecopy](https://github.com/Ikairo-dev/simplecopy) |
 | <img src="https://raw.githubusercontent.com/G9Pedro/marrow-simpleluckyblock/main/docs/logo.svg" width="40" alt=""> | [Simple Lucky Block](https://github.com/G9Pedro/marrow-simpleluckyblock) | A block that gives a reward or a punishment when you break it. | [af-an/simpleluckyblock](https://github.com/af-an/simpleluckyblock) |
 | <img src="https://raw.githubusercontent.com/G9Pedro/marrow-simplequiver/main/docs/logo.svg" width="40" alt=""> | [Simple Quiver](https://github.com/G9Pedro/marrow-simplequiver) | A quiver that carries 256 arrows, feeds your bow and crossbow, and lets you pick the next arrow. | [Strubbelkopp/Quiver](https://github.com/Strubbelkopp/Quiver) |
+| <img src="https://raw.githubusercontent.com/G9Pedro/marrow-smallitemsmod/main/docs/logo.svg" width="40" alt=""> | [Small Items Mod](https://github.com/G9Pedro/marrow-smallitemsmod) | Makes the item you hold and your empty hand smaller or bigger and moves them. | [TheSuperFluffyCat/Smallhands](https://github.com/TheSuperFluffyCat/Smallhands) |
 | <img src="https://raw.githubusercontent.com/G9Pedro/marrow-smartvillagers/main/docs/logo.svg" width="40" alt=""> | [Smart Villagers Follow Emeralds](https://github.com/G9Pedro/marrow-smartvillagers) | Villagers follow players who hold emeralds. | [enjarai/smart-villagers-follow-emeralds](https://github.com/enjarai/smart-villagers-follow-emeralds) |
 | <img src="https://raw.githubusercontent.com/G9Pedro/marrow-snowballknockback/main/docs/logo.svg" width="40" alt=""> | [Snowball and Egg Knockback](https://github.com/G9Pedro/marrow-snowballknockback) | Snowballs, eggs and ender pearls can push and hurt players and other mobs. | [capitalistspz/SnowballKB](https://github.com/capitalistspz/SnowballKB) |
 | <img src="https://raw.githubusercontent.com/G9Pedro/marrow-spartanshields/main/docs/logo.svg" width="40" alt=""> | [Spartan Shields](https://github.com/G9Pedro/marrow-spartanshields) | Basic and tower shields in many materials, with a shield bash and the Spikes, Firebrand and Payback enchantments. | [ObliviousSpartan/SpartanShields](https://github.com/ObliviousSpartan/SpartanShields) |
