@@ -8,7 +8,7 @@ Each port has its own repository, with a test that runs in the real game. This o
 the workflow that tests them.
 
 <!-- list -->
-104 ports so far.
+105 ports so far.
 
 | | Mod | What it does | Original |
 |---|---|---|---|
@@ -53,6 +53,7 @@ the workflow that tests them.
 | <img src="https://raw.githubusercontent.com/G9Pedro/marrow-enchantmentdisabler/main/docs/logo.svg" width="40" alt=""> | [Enchantment Disabler](https://github.com/G9Pedro/marrow-enchantmentdisabler) | Switch enchantments off in loot, trades and the enchanting table, and cap levels. | [pajicadvance/enchantmentdisabler](https://github.com/pajicadvance/enchantmentdisabler) |
 | <img src="https://raw.githubusercontent.com/G9Pedro/marrow-expcounter/main/docs/logo.svg" width="40" alt=""> | [EXP Counter](https://github.com/G9Pedro/marrow-expcounter) | Your experience points towards the next level and in total, above the experience bar. | [Mars-The-Planet/EXP-Counter](https://github.com/Mars-The-Planet/EXP-Counter) |
 | <img src="https://raw.githubusercontent.com/G9Pedro/marrow-explosiveenhancement/main/docs/logo.svg" width="40" alt=""> | [Explosive Enhancement](https://github.com/G9Pedro/marrow-explosiveenhancement) | Replaces the explosion particles with a blast wave, a fireball, sparks and smoke, and with bubbles under water. | [Superkat32/Explosive-Enhancement](https://github.com/Superkat32/Explosive-Enhancement) |
+| <img src="https://raw.githubusercontent.com/G9Pedro/marrow-extraplayerrender/main/docs/logo.svg" width="40" alt=""> | [Extra Player Renderer](https://github.com/G9Pedro/marrow-extraplayerrender) | Draws your own character on the HUD, like a paper doll. | [TartaricAcid/ExtraPlayerRenderer](https://github.com/TartaricAcid/ExtraPlayerRenderer) |
 | <img src="https://raw.githubusercontent.com/G9Pedro/marrow-fishingoverhaul/main/docs/logo.svg" width="40" alt=""> | [Fishing Overhaul](https://github.com/G9Pedro/marrow-fishingoverhaul) | Reeling in starts a timing game, and a perfect hit gives the catch twice. | [pitbox46/FishingOverhaul](https://github.com/pitbox46/FishingOverhaul) |
 | <img src="https://raw.githubusercontent.com/G9Pedro/marrow-fishingreal/main/docs/logo.svg" width="40" alt=""> | [Fishing Real](https://github.com/G9Pedro/marrow-fishingreal) | Fishing pulls up the living fish instead of the item. | [ExpensiveKoala/Fishing-Real](https://github.com/ExpensiveKoala/Fishing-Real) |
 | <img src="https://raw.githubusercontent.com/G9Pedro/marrow-foodexpansion/main/docs/logo.svg" width="40" alt=""> | [Food Expansion](https://github.com/G9Pedro/marrow-foodexpansion) | More than thirty new foods, meat from more animals, a chocolate cake and stew bowls that stack. | [raulsmartin/Food-Expansion](https://github.com/raulsmartin/Food-Expansion) |
