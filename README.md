@@ -8,7 +8,7 @@ Each port has its own repository, with a test that runs in the real game. This o
 the workflow that tests them.
 
 <!-- list -->
-105 ports so far.
+106 ports so far.
 
 | | Mod | What it does | Original |
 |---|---|---|---|
@@ -101,6 +101,7 @@ the workflow that tests them.
 | <img src="https://raw.githubusercontent.com/G9Pedro/marrow-speedfovlimiter/main/docs/logo.svg" width="40" alt=""> | [Speed FOV Limiter](https://github.com/G9Pedro/marrow-speedfovlimiter) | Limits how far speed and slowness change your field of view. | [JustAlittleWolf/SpeedFOVLimiter](https://github.com/JustAlittleWolf/SpeedFOVLimiter) |
 | <img src="https://raw.githubusercontent.com/G9Pedro/marrow-stitchedsnow/main/docs/logo.svg" width="40" alt=""> | [Stitched Snow](https://github.com/G9Pedro/marrow-stitchedsnow) | Snow piles up in layers while it snows, deeper against walls and other snow. | [Slainlight/StitchedSnow](https://github.com/Slainlight/StitchedSnow) |
 | <img src="https://raw.githubusercontent.com/G9Pedro/marrow-stonecutterdamage/main/docs/logo.svg" width="40" alt=""> | [Stonecutter Damage](https://github.com/G9Pedro/marrow-stonecutterdamage) | Creatures standing on a stonecutter are hurt. | [un-pogaz/Stonecutter-Damage](https://github.com/un-pogaz/Stonecutter-Damage) |
+| <img src="https://raw.githubusercontent.com/G9Pedro/marrow-talkbubbles/main/docs/logo.svg" width="40" alt=""> | [Talk Bubbles](https://github.com/G9Pedro/marrow-talkbubbles) | Chat messages appear in bubbles above players. | [Globox1997/TalkBubbles](https://github.com/Globox1997/TalkBubbles) |
 | <img src="https://raw.githubusercontent.com/G9Pedro/marrow-teleportcommands/main/docs/logo.svg" width="40" alt=""> | [Teleport Commands](https://github.com/G9Pedro/marrow-teleportcommands) | /home, /warp, /tpa, /back and /worldspawn, on the server only. | [MrSn0wy/TeleportCommands](https://github.com/MrSn0wy/TeleportCommands) |
 | <img src="https://raw.githubusercontent.com/G9Pedro/marrow-tntimer/main/docs/logo.svg" width="40" alt=""> | [TNTimer](https://github.com/G9Pedro/marrow-tntimer) | A countdown for primed TNT, above it or in a list on the screen. | [Gabrieli2806/TNTimer](https://github.com/Gabrieli2806/TNTimer) |
 | <img src="https://raw.githubusercontent.com/G9Pedro/marrow-tnttime/main/docs/logo.svg" width="40" alt=""> | [TNT Time](https://github.com/G9Pedro/marrow-tnttime) | Shows the seconds left above primed TNT. | [shateq/tnttime](https://github.com/shateq/tnttime) |
