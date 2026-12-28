@@ -8,7 +8,7 @@ Each port has its own repository, with a test that runs in the real game. This o
 the workflow that tests them.
 
 <!-- list -->
-116 ports so far.
+117 ports so far.
 
 | | Mod | What it does | Original |
 |---|---|---|---|
@@ -88,6 +88,7 @@ the workflow that tests them.
 | <img src="https://raw.githubusercontent.com/G9Pedro/marrow-obsidiandiamonds/main/docs/logo.svg" width="40" alt=""> | [Diamond In The Rough](https://github.com/G9Pedro/marrow-obsidiandiamonds) | Dragon fireballs turn obsidian into diamond ore, for renewable diamonds. | [ArshiaDPG/Diamond-In-The-Rough-Fabric](https://github.com/ArshiaDPG/Diamond-In-The-Rough-Fabric) |
 | <img src="https://raw.githubusercontent.com/G9Pedro/marrow-optimaleat/main/docs/logo.svg" width="40" alt=""> | [Optimal Eat](https://github.com/G9Pedro/marrow-optimaleat) | Eats one food per press of the use key, so you do not start the next by holding it. | [sootysplash/optimal-eat](https://github.com/sootysplash/optimal-eat) |
 | <img src="https://raw.githubusercontent.com/G9Pedro/marrow-passivemobs/main/docs/logo.svg" width="40" alt=""> | [Passive Mobs](https://github.com/G9Pedro/marrow-passivemobs) | Hostile and neutral mobs leave you alone. | [Tslat/Passive-Mobs](https://github.com/Tslat/Passive-Mobs) |
+| <img src="https://raw.githubusercontent.com/G9Pedro/marrow-perfectaccuracy/main/docs/logo.svg" width="40" alt=""> | [Perfect Accuracy](https://github.com/G9Pedro/marrow-perfectaccuracy) | Arrows and thrown things of players fly exactly where they aim. | [Fourmisain/PerfectAccuracy](https://github.com/Fourmisain/PerfectAccuracy) |
 | <img src="https://raw.githubusercontent.com/G9Pedro/marrow-petowner/main/docs/logo.svg" width="40" alt=""> | [Pet Owner](https://github.com/G9Pedro/marrow-petowner) | Shows who owns a pet. | [PotatoPresident/PetOwner](https://github.com/PotatoPresident/PetOwner) |
 | <img src="https://raw.githubusercontent.com/G9Pedro/marrow-playerladder/main/docs/logo.svg" width="40" alt=""> | [PlayerLadder](https://github.com/G9Pedro/marrow-playerladder) | Right click a player with an empty hand to sit on their head. | [ForwarD-NerN/PlayerLadder](https://github.com/ForwarD-NerN/PlayerLadder) |
 | <img src="https://raw.githubusercontent.com/G9Pedro/marrow-pockets/main/docs/logo.svg" width="40" alt=""> | [Pockets](https://github.com/G9Pedro/marrow-pockets) | Gives leather pants pockets to store items in. | [apace100/pockets](https://github.com/apace100/pockets) |
