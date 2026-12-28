@@ -8,7 +8,7 @@ Each port has its own repository, with a test that runs in the real game. This o
 the workflow that tests them.
 
 <!-- list -->
-98 ports so far.
+99 ports so far.
 
 | | Mod | What it does | Original |
 |---|---|---|---|
@@ -69,6 +69,7 @@ the workflow that tests them.
 | <img src="https://raw.githubusercontent.com/G9Pedro/marrow-itemsigns/main/docs/logo.svg" width="40" alt=""> | [Item Signs](https://github.com/G9Pedro/marrow-itemsigns) | Put items on empty signs, like a flat item frame. | [Roundaround/mc-item-signs](https://github.com/Roundaround/mc-item-signs) |
 | <img src="https://raw.githubusercontent.com/G9Pedro/marrow-jumpresetindicator/main/docs/logo.svg" width="40" alt=""> | [Jump Reset Indicator](https://github.com/G9Pedro/marrow-jumpresetindicator) | Says how early or late your jump came after being hit. | [sootysplash/jump-reset](https://github.com/sootysplash/jump-reset) |
 | <img src="https://raw.githubusercontent.com/G9Pedro/marrow-kacchi/main/docs/logo.svg" width="40" alt=""> | [Farmer's Delight: Kacchi](https://github.com/G9Pedro/marrow-kacchi) | Kacchi biryani, rice and fish dishes, a tea crop, milk tea and hilsa for Farmer's Delight. | [Hasnat4763/farmers-delight-kacchi-neoforge-1.21.1](https://github.com/Hasnat4763/farmers-delight-kacchi-neoforge-1.21.1) |
+| <img src="https://raw.githubusercontent.com/G9Pedro/marrow-lavabuckettrash/main/docs/logo.svg" width="40" alt=""> | [Lava Bucket Trash](https://github.com/G9Pedro/marrow-lavabuckettrash) | Right-click a lava bucket in your inventory with a stack to destroy it. | [vercte/LavaBucketTrash](https://github.com/vercte/LavaBucketTrash) |
 | <img src="https://raw.githubusercontent.com/G9Pedro/marrow-lavaglass/main/docs/logo.svg" width="40" alt=""> | [Lava Turns Sand into Glass](https://github.com/G9Pedro/marrow-lavaglass) | Sand that touches lava turns into glass. | [Mars-The-Planet/Lava-Turns-Sand-into-Glass](https://github.com/Mars-The-Planet/Lava-Turns-Sand-into-Glass) |
 | <img src="https://raw.githubusercontent.com/G9Pedro/marrow-milletdelight/main/docs/logo.svg" width="40" alt=""> | [Millet Delight](https://github.com/G9Pedro/marrow-milletdelight) | A millet crop, millet bales and cake, and millet dishes for Farmer's Delight. | [DreaMemory2/MilletDelight](https://github.com/DreaMemory2/MilletDelight) |
 | <img src="https://raw.githubusercontent.com/G9Pedro/marrow-mobbossbars/main/docs/logo.svg" width="40" alt=""> | [MobBossBars](https://github.com/G9Pedro/marrow-mobbossbars) | Boss bars for the mobs you choose. | [Totobird-Creations/MobBossBars-Mod](https://github.com/Totobird-Creations/MobBossBars-Mod) |
