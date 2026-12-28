@@ -8,7 +8,7 @@ Each port has its own repository, with a test that runs in the real game. This o
 the workflow that tests them.
 
 <!-- list -->
-44 ports so far.
+45 ports so far.
 
 | | Mod | What it does | Original |
 |---|---|---|---|
@@ -55,5 +55,6 @@ the workflow that tests them.
 | <img src="https://raw.githubusercontent.com/G9Pedro/marrow-totemcounter/main/docs/logo.svg" width="40" alt=""> | [TotemCounter](https://github.com/G9Pedro/marrow-totemcounter) | Counts totem pops and your totems. | [uku3lig/totemcounter](https://github.com/uku3lig/totemcounter) |
 | <img src="https://raw.githubusercontent.com/G9Pedro/marrow-trofers/main/docs/logo.svg" width="40" alt=""> | [Trofers](https://github.com/G9Pedro/marrow-trofers) | Trophies that mobs drop by a small chance. Put them on show, and click some of them for a small reward. | [ochotonida/trofers](https://github.com/ochotonida/trofers) |
 | <img src="https://raw.githubusercontent.com/G9Pedro/marrow-unseaworthy/main/docs/logo.svg" width="40" alt=""> | [Unseaworthy](https://github.com/G9Pedro/marrow-unseaworthy) | Boats are tossed about in oceans and break apart. | [murphy-slaw/unseaworthy](https://github.com/murphy-slaw/unseaworthy) |
+| <img src="https://raw.githubusercontent.com/G9Pedro/marrow-victus/main/docs/logo.svg" width="40" alt=""> | [Victus](https://github.com/G9Pedro/marrow-victus) | Heart aspects: special hearts that take the place of your normal ones, each with its own effect when it breaks. | [glisco03/victus](https://github.com/glisco03/victus) |
 | <img src="https://raw.githubusercontent.com/G9Pedro/marrow-wanderingcollector/main/docs/logo.svg" width="40" alt=""> | [Wandering Collector](https://github.com/G9Pedro/marrow-wanderingcollector) | Wandering traders sell you the items you lost. | [Siphalor/wandering-collector](https://github.com/Siphalor/wandering-collector) |
 <!-- /list -->
