@@ -8,7 +8,7 @@ Each port has its own repository, with a test that runs in the real game. This o
 the workflow that tests them.
 
 <!-- list -->
-115 ports so far.
+116 ports so far.
 
 | | Mod | What it does | Original |
 |---|---|---|---|
@@ -93,6 +93,7 @@ the workflow that tests them.
 | <img src="https://raw.githubusercontent.com/G9Pedro/marrow-pockets/main/docs/logo.svg" width="40" alt=""> | [Pockets](https://github.com/G9Pedro/marrow-pockets) | Gives leather pants pockets to store items in. | [apace100/pockets](https://github.com/apace100/pockets) |
 | <img src="https://raw.githubusercontent.com/G9Pedro/marrow-potionbar/main/docs/logo.svg" width="40" alt=""> | [Potion Bar](https://github.com/G9Pedro/marrow-potionbar) | Every status effect gets a bar that runs down. | [Hainer007/Potion-Bar](https://github.com/Hainer007/Potion-Bar) |
 | <img src="https://raw.githubusercontent.com/G9Pedro/marrow-potioncauldron/main/docs/logo.svg" width="40" alt=""> | [Potion Cauldron](https://github.com/G9Pedro/marrow-potioncauldron) | Cauldrons hold potions: fill them from bottles, take bottles out and tip arrows. | [maxoduke/Potion-Cauldron](https://github.com/maxoduke/Potion-Cauldron) |
+| <img src="https://raw.githubusercontent.com/G9Pedro/marrow-quicksort/main/docs/logo.svg" width="40" alt=""> | [Quicksort](https://github.com/G9Pedro/marrow-quicksort) | A chest on a diamond or emerald block sorts its items into the nearby chests that already hold them. | [pcal43/mc-quicksort](https://github.com/pcal43/mc-quicksort) |
 | <img src="https://raw.githubusercontent.com/G9Pedro/marrow-ramel/main/docs/logo.svg" width="40" alt=""> | [Ramel](https://github.com/G9Pedro/marrow-ramel) | A dashing camel rams and throws what it runs into. | [rosebudmods/ramel](https://github.com/rosebudmods/ramel) |
 | <img src="https://raw.githubusercontent.com/G9Pedro/marrow-rsec/main/docs/logo.svg" width="40" alt=""> | [Rain Should Extinguish Campfires](https://github.com/G9Pedro/marrow-rsec) | Rain puts out campfires that stand in the open. | [restonic4/Rain-should-extinguish-campfires](https://github.com/restonic4/Rain-should-extinguish-campfires) |
 | <img src="https://raw.githubusercontent.com/G9Pedro/marrow-safecrystals/main/docs/logo.svg" width="40" alt=""> | [Safe Crystals](https://github.com/G9Pedro/marrow-safecrystals) | Holding an end crystal, you cannot punch the obsidian or bedrock under your aim by mistake. | [mrkoszos/nocrystalbreak](https://github.com/mrkoszos/nocrystalbreak) |
