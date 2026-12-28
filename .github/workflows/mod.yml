@@ -47,6 +47,9 @@ jobs:
           fi
           for t in marrow blood; do dirname "$(find ~/tools/$t -type f -name $t -perm -u+x | head -1)" >> "$GITHUB_PATH"; done
           echo "MARROW_SDK=$(dirname "$(find ~/tools/sdk -maxdepth 3 -name workspace.blood | head -1)")" >> "$GITHUB_ENV"
+      # Marrow parses only some kinds of data files, and Minecraft loads no world with a broken one.
+      - name: Data files are valid JSON
+        run: find . -path ./.git -prune -o \( -name '*.json' -o -name '*.mcmeta' \) -print0 | xargs -0 -r -n1 jq empty
       - name: Test
         run: marrow test . --sdk "$MARROW_SDK" --db "$RUNNER_TEMP/db"
       - name: Pack
